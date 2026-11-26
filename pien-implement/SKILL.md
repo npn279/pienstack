@@ -1,21 +1,21 @@
 ---
-name: eng-implement
+name: pien-implement
 description: Implement an authorized feature, plan or bug fix that needs coordinated code changes and verification. Handle small local edits directly. Do not use for read-only questions, reviews or documentation-only work.
 ---
 
 # Implement
 
 Implementation does not authorize commit, rebase, push, MR or deploy. Paths like
-`../eng-principles/SKILL.md` are relative to this skill's folder.
+`../pien-principles/SKILL.md` are relative to this skill's folder.
 
 ## 1. Prepare
 
-- Read `../eng-principles/SKILL.md`, then find and read the project facts (its "Project facts"
+- Read `../pien-principles/SKILL.md`, then find and read the project facts (its "Project facts"
   section).
 - Use the branch and checkout rules from the facts. Preserve unrelated changes.
-- If there is no approved plan and the work is substantive, run eng-plan steps 3-5 (problem and
+- If there is no approved plan and the work is substantive, run pien-plan steps 3-5 (problem and
   open decisions, load model, approach) and its gate (step 8) before you edit. Edit only if the gate
-  passes; otherwise stop and ask. For a bug whose cause is not evidenced, run eng-debug first.
+  passes; otherwise stop and ask. For a bug whose cause is not evidenced, run pien-debug first.
 - Delegation: if the user's own rules name a delegate (another agent or model), follow them;
   otherwise do the work yourself. The skill does not assume any tool.
 
@@ -107,4 +107,4 @@ Report in the user's language:
 - deviations from the plan and out-of-scope findings.
 
 Update the task notes where the facts say. If work remains or continues in another session, update
-the handoff note (eng-principles "Handoff between sessions").
+the handoff note (pien-principles "Handoff between sessions").

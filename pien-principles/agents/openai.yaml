@@ -1,0 +1,5 @@
+interface:
+  display_name: "Pien principles"
+  short_description: "Shared principles and project-facts lookup for the pien-* skills"
+policy:
+  allow_implicit_invocation: false

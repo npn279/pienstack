@@ -1,11 +1,11 @@
 ---
-name: eng-retro
+name: pien-retro
 description: Turn a mistake, user correction, incident or rework into a lasting fix in tests, checks, skills or project facts, or audit skills, facts and memory for stale or duplicate rules. Use after an incident, after a large task, when the user corrects the same kind of thing again, or when asked to audit or prune.
 ---
 
 # Retro
 
-Read `../eng-principles/SKILL.md` (relative to this skill's folder; "Turn lessons into
+Read `../pien-principles/SKILL.md` (relative to this skill's folder; "Turn lessons into
 structure"), then find and read the project facts.
 
 ## 1. Collect
@@ -35,7 +35,7 @@ implement, debug, review or deliver).
 | Can be checked by a machine | A test, lint rule, script or CI job in the project |
 | Project-specific rule or number | The project facts file or its checklist |
 | Domain term that was confused or misused, or that a plan settled | The Glossary in the project facts |
-| Applies to every project | An eng-* skill or eng-principles, with the real failure as the example |
+| Applies to every project | An pien-* skill or pien-principles, with the real failure as the example |
 | User preference about how to work | The agent's memory or the user's own rules |
 | One-off | Nowhere; say why |
 

@@ -1,12 +1,12 @@
 ---
-name: eng-setup-project
-description: Create or update a project's facts file that the eng-* skills read (commands, scale target, rules, risk areas). Use when a project has no facts file, when the user asks to set one up, or when the facts are out of date.
+name: pien-setup-project
+description: Create or update a project's facts file that the pien-* skills read (commands, scale target, rules, risk areas). Use when a project has no facts file, when the user asks to set one up, or when the facts are out of date.
 ---
 
 # Set up project facts
 
-The eng-* skills describe how to work. The project facts describe this project. Keep project
-details out of the skills. The lookup rule the skills use is in `../eng-principles/SKILL.md`
+The pien-* skills describe how to work. The project facts describe this project. Keep project
+details out of the skills. The lookup rule the skills use is in `../pien-principles/SKILL.md`
 ("Project facts"), relative to this skill's folder.
 
 ## Create or update
@@ -24,7 +24,7 @@ details out of the skills. The lookup rule the skills use is in `../eng-principl
    ```markdown
    ## Agent skills
 
-   Project facts for the eng-* skills: `<path to facts file>`.
+   Project facts for the pien-* skills: `<path to facts file>`.
    ```
 
    If both files are missing, ask which one to create. Do not put a local-only path in a committed

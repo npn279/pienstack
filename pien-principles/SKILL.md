@@ -1,6 +1,6 @@
 ---
-name: eng-principles
-description: Shared engineering principles and the project-facts lookup that the other eng-* skills read by path. Type it to read or change the principles.
+name: pien-principles
+description: Shared engineering principles and the project-facts lookup that the other pien-* skills read by path. Type it to read or change the principles.
 disable-model-invocation: true
 ---
 
@@ -12,14 +12,14 @@ project facts win; record the conflict in the plan or report.
 
 ## Project facts
 
-The eng-* skills describe how to work. The project facts describe one project: commands, scale
+The pien-* skills describe how to work. The project facts describe one project: commands, scale
 target, rules and risk areas. To find them:
 
 1. Walk up from the current directory to `$HOME`, also above the Git root. The first `AGENTS.md` or
    `CLAUDE.md` with a section `## Agent skills` names the facts file.
 2. If there is no such section, use `docs/agents/project-facts.md` in the repository, if it exists.
 3. If neither exists, the project has no facts. Continue with what the repository shows, say so in
-   the report, and offer eng-setup-project.
+   the report, and offer pien-setup-project.
 
 ## Handoff between sessions
 

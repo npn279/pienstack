@@ -1,5 +1,5 @@
 ---
-name: eng-plan
+name: pien-plan
 description: Plan a substantive feature or bug fix before coding, when the user asks for a plan or design, or when the right approach is not obvious. Do not use for explanations, lookups, status checks, reviews or small local edits.
 ---
 
@@ -8,13 +8,13 @@ description: Plan a substantive feature or bug fix before coding, when the user 
 The plan is the deliverable. Do not edit source while planning. A plan does not authorize
 implementation; only the user's request does (step 8). Return the plan in chat; write it to the
 task notes only when the facts name a path and the user wants it stored, or when the work will
-continue in another session (eng-principles "Handoff between sessions").
+continue in another session (pien-principles "Handoff between sessions").
 
-Paths like `../eng-principles/SKILL.md` are relative to this skill's folder.
+Paths like `../pien-principles/SKILL.md` are relative to this skill's folder.
 
 ## 1. Load context
 
-- Read `../eng-principles/SKILL.md`, then find and read the project facts (its "Project facts"
+- Read `../pien-principles/SKILL.md`, then find and read the project facts (its "Project facts"
   section).
 - Read the relevant code, its direct callers and tests. Separate verified facts, reported symptoms
   and assumptions.
@@ -30,7 +30,7 @@ path whose call rate or data volume can grow, or a project risk area. Otherwise 
 
 - Feature: write one concrete caller example with input, observable result and errors.
 - Bug: write the trigger, the expected behavior and the evidenced cause. If the cause is not
-  evidenced, plan the eng-debug loop first.
+  evidenced, plan the pien-debug loop first.
 - Write what is out of scope.
 - Challenge the request: what problem is behind it, and could a smaller change (to the requirement,
   the data or the flow) remove the problem instead of solving it? If so, put that option to the user
@@ -146,5 +146,5 @@ this"), check the gate. Stop, show the plan and ask when any of these is true:
 - A load-model cell is unknown and you cannot measure it cheaply.
 
 Otherwise write each recommendation you chose as an assumption in the plan, say that the gate
-passed, and continue with eng-implement. The implementation report repeats the plan and its
+passed, and continue with pien-implement. The implementation report repeats the plan and its
 assumptions, so the user can correct them.

@@ -1,5 +1,5 @@
 ---
-name: eng-deliver
+name: pien-deliver
 description: Carry out explicitly requested commits, rebases, pushes or merge/pull request creation. Do not use for status or CI checks, advice, short description edits or work without delivery authorization.
 ---
 
@@ -13,7 +13,7 @@ for another ticket does not carry over. Finish safe preparation before you ask f
 
 ## Before any action
 
-- Read `../eng-principles/SKILL.md` (relative to this skill's folder), then find and read the
+- Read `../pien-principles/SKILL.md` (relative to this skill's folder), then find and read the
   project facts (its "Project facts" section). Check the branch, status, staged files and remotes. Do not stage blindly;
   preserve unrelated work.
 - Tie the existing evidence to the exact content it tested. If the content changed after the

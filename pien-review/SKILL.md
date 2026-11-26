@@ -1,12 +1,12 @@
 ---
-name: eng-review
-description: Review a substantive code change (uncommitted diff, commit, branch or MR) or an implementation plan for concrete defects when review is requested. Use instead of a generic code review when the project has eng-* project facts. Do not use for explanations, lookups or CI status checks.
+name: pien-review
+description: Review a substantive code change (uncommitted diff, commit, branch or MR) or an implementation plan for concrete defects when review is requested. Use instead of a generic code review when the project has pien-* project facts. Do not use for explanations, lookups or CI status checks.
 ---
 
 # Review
 
 A review is read-only. Do not edit, fix, commit, push or post comments unless the task separately
-authorizes it. Paths like `../eng-principles/SKILL.md` are relative to this skill's folder. Read it,
+authorizes it. Paths like `../pien-principles/SKILL.md` are relative to this skill's folder. Read it,
 then find and read the project facts.
 
 ## 1. Fix the target
@@ -17,7 +17,7 @@ then find and read the project facts.
 - Read the whole diff and enough callers, tests and contracts to understand every changed path.
   Done when you have read every changed hunk and can name the callers of every changed public
   function, endpoint, event or schema.
-- Plan: check it against the eng-plan self-check, the load model and the lenses. Report missing
+- Plan: check it against the pien-plan self-check, the load model and the lenses. Report missing
   decisions as findings.
 
 ## 2. Check against the spec

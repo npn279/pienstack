@@ -1,6 +1,6 @@
 # Project facts: <project name>
 
-Read by the eng-* skills. Keep each line short. Link to existing rule files instead of copying them.
+Read by the pien-* skills. Keep each line short. Link to existing rule files instead of copying them.
 
 ## Scope
 

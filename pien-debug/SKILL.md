@@ -1,11 +1,11 @@
 ---
-name: eng-debug
+name: pien-debug
 description: Find the root cause of a bug, failure, wrong output or performance problem, and fix it when authorized. Use when something is broken, failing, slow or unexpected and the cause is not yet evidenced.
 ---
 
 # Debug
 
-Paths like `../eng-principles/SKILL.md` are relative to this skill's folder. Read it ("Fix the root
+Paths like `../pien-principles/SKILL.md` are relative to this skill's folder. Read it ("Fix the root
 cause, and the pattern" and "Prove it on the real path"), then find and read the project facts.
 
 ## Authorization
@@ -83,14 +83,14 @@ contains:
 - the cause in one sentence, with its evidence (the loop command and its redacted result), and a
   short timeline of one concrete case ("10:00:01 worker A takes #123; 10:00:31 the timeout ends and
   the queue redelivers; worker B also processes #123"), written per "Explain in plain words, with
-  examples" in eng-principles;
+  examples" in pien-principles;
 - the proposed root-cause fix, not a guard around the symptom ("Fix the root cause, and the
   pattern");
 - other places with the same pattern;
 - the seam for the regression test;
 - the risk of the fix: one-way doors, changed contracts, project risk areas.
 
-If the fix is substantive, offer eng-plan for it.
+If the fix is substantive, offer pien-plan for it.
 
 ## 5. Fix (when authorized)
 
@@ -103,4 +103,4 @@ If the fix is substantive, offer eng-plan for it.
 
 - Re-run the original (not minimised) loop. Remove the tagged logs and throwaway code.
 - Write the confirmed cause in the commit or MR text.
-- If this kind of bug can recur, run eng-retro.
+- If this kind of bug can recur, run pien-retro.
