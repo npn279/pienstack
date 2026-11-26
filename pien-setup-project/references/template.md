@@ -13,6 +13,7 @@ Read by the pien-* skills. Keep each line short. Link to existing rule files ins
 - Full local CI before push (must mirror the CI jobs):
 - Opt-in or environment-gated tests, when they are required, and the pass rule (for example skipped 0):
 - Coding standards files the review checks (beyond lint and formatter configs):
+- File and function size limits, if not the default (about 1,000 lines per file, 100 per function):
 
 ## Run the app
 

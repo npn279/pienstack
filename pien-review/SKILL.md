@@ -34,9 +34,9 @@ wrong row and each unrequested behavior with a real cost is a finding.
 ## 3. Check against the standards
 
 Read `references/standards.md`. Check the code the change adds or edits against the project's
-documented standards (hard rules: cite the file and rule) and against the smell list (judgement
-calls: "possible <smell>", only with a concrete cost). Skip what lint or formatting already
-enforces.
+documented standards (hard rules: cite the file and rule) and against its Design, Tests and
+Cleanup baseline (judgement calls: "possible <item>", only with a concrete cost). Skip what lint or
+formatting already enforces.
 
 ## 4. Review through the lenses
 
