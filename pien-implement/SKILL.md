@@ -56,6 +56,9 @@ When a delegate builds a slice, read `references/delegation.md` first.
 
 ## 3. Keep it simple and safe
 
+- Before the first slice, read `../pien-review/references/standards.md`, then the project standards
+  files it tells you to find. Write new code to those rules and avoid the smells it lists; review
+  checks the same list.
 - Add only what a requirement or the scale target needs.
 - Bound every new query, call, loop, retry, cache and concurrent task.
 - Check every new input against "Guard trust boundaries".
@@ -63,6 +66,9 @@ When a delegate builds a slice, read `references/delegation.md` first.
 - Test behavior through public interfaces. Do not mock internal collaborators. Do not compute the
   expected value the same way the code does.
 - Do not edit existing tests to make them pass. If an existing test must change, say why.
+- Before verify, clean the diff: remove debug prints, tagged temporary logs, commented-out code,
+  unused imports and helpers, and comments that only restate the code. Keep comments that say why
+  (a constraint, a trap, a link to the decision).
 
 Scope:
 

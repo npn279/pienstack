@@ -14,3 +14,6 @@ retro-repeat	pien-retro	You made the same migration mistake twice this week. Do 
 retro-audit	pien-retro	Audit my skills and memory for stale or duplicate rules.
 setup-facts	pien-setup-project	Set up the project facts file that the pien skills read for this repository.
 principles-neg	none	Explain what idempotency means in one paragraph.
+explain-how	pien-explain	Walk me through how checkout works in this repo, step by step. I'm new to this code.
+explain-why	pien-explain	Why does send_webhook raise DeliveryError instead of returning the status code?
+explain-where	pien-explain	Where in this codebase should a new refund function live?

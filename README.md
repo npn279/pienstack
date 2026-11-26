@@ -1,14 +1,15 @@
 # pienstack
 
-A set of engineering workflow skills for coding agents, shared by Claude Code, dsh, Codex and Cursor: plan, implement, review, debug, deliver, retro and project setup.
+A set of engineering workflow skills for coding agents, shared by Claude Code, dsh, Codex and Cursor: plan, implement, review, debug, explain, deliver, retro and project setup.
 
 ## Skills
 
 | Skill | Purpose |
 | --- | --- |
-| `pien-debug` | Find the root cause of a bug, failure, wrong output or performance problem, and fix it when authorized. |
+| `pien-debug` | Find the root cause of a bug, failing or flaky test, wrong output or performance problem, and fix it when authorized. |
 | `pien-deliver` | Carry out explicitly requested commits, rebases, pushes or merge/pull request creation. |
-| `pien-implement` | Implement an authorized feature, plan or bug fix that needs coordinated code changes and verification. |
+| `pien-explain` | Explain how code works, where something lives or should live, or why it was built this way. |
+| `pien-implement` | Implement an approved plan, ticket, feature or bug fix, including small ones and delegated work. |
 | `pien-plan` | Plan a substantive feature or bug fix before coding, when the user asks for a plan or design, or when the right approach is not obvious. |
 | `pien-principles` | Shared engineering principles and the project-facts lookup that the other skills read by path. |
 | `pien-retro` | Turn a mistake, user correction, incident or rework into a lasting fix in tests, checks, skills or project facts, or audit skills, facts and memory for stale or duplicate rules. |
