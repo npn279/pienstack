@@ -35,7 +35,8 @@ done when it is:
 - runnable by you, without a person in the loop;
 - already run once, with the command and its (redacted) result shown.
 
-Ways to build it, in order: a failing test at the right seam, an HTTP call to a local server, a CLI
+When the project facts have "Run the app" steps, start from them to reach the real path. Ways to
+build it, in order: a failing test at the right seam, an HTTP call to a local server, a CLI
 run with a fixture, a replay of a captured payload, a small harness, a loop of many random inputs, a
 bisect script between a good and a bad state, or a diff of old and new versions on the same input.
 

@@ -16,8 +16,8 @@ Paths like `../pien-principles/SKILL.md` are relative to this skill's folder.
 
 - Read `../pien-principles/SKILL.md`, then find and read the project facts (its "Project facts"
   section).
-- Read the relevant code, its direct callers and tests. Separate verified facts, reported symptoms
-  and assumptions.
+- Read the relevant code, its direct callers and tests, and the decision records (ADRs) for that
+  area if the project has them. Separate verified facts, reported symptoms and assumptions.
 
 ## 2. Triage
 
@@ -80,16 +80,9 @@ Decisions are the user's.
 
 ## 4. Load model
 
-One row for each path whose call rate or data volume can grow:
-
-| Path | Caller | Calls per minute | Rows or items per call | Cost per call (tokens / $) | Growth | Bound |
-|---|---|---|---|---|---|---|
-
-List every other path the change touches in one line: "not hot: <path> (<reason>)".
-
-Compare the rows with the scale target ("Know the load before you choose the design"). Fill unknown
-cells with the cheapest safe measurement (a query plan, one timed call, a row count the user can
-run). Do not guess silently.
+List every path the change touches. For each path whose call rate or data volume can grow, read
+`references/load-model.md` and fill its row. For every other path write one line: "not hot: <path>
+(<reason>)". Done when every touched path has a row or a "not hot" line.
 
 ## 5. Choose the approach
 
@@ -108,6 +101,8 @@ run). Do not guess silently.
 
 - Smallest complete change, by component, with the owner of each rule and the data shape.
 - Thin first slice: the smallest end-to-end path you will build and measure first.
+- Slices: if the work needs more than one slice, or slices will go to delegates or other sessions,
+  read `references/slices.md` and write the slice list with its blocking edges.
 - Acceptance criteria, each mapped to one observable check. Every hot path has a check at the scale
   target.
 - Test seams: the public interfaces where the test-first tests go, what each one catches, and why
@@ -120,6 +115,9 @@ run). Do not guess silently.
   did not settle.
 - Idempotency: for each new write, job or handler, how it behaves on retry, crash and concurrent
   runs ("Make operations idempotent").
+- Decision records: mark each decision that is hard to reverse, surprising without context, and the
+  result of a real trade-off as "ADR". After the user approves the plan, write each one per
+  `references/adr.md`. A decision missing any of the three gets no record.
 
 ## 7. Self-check
 
@@ -131,6 +129,8 @@ run). Do not guess silently.
 - The problem has a standard name (or "none fits"), and the approaches include a standard solution.
 - The problem statement and each decision have a concrete example, and every term the user may not
   know has a short meaning on first use.
+- With more than one slice: each slice has its blocking edges and an acceptance check, and fits one
+  delegate brief.
 
 ## 8. Gate
 

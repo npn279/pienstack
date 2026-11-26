@@ -24,16 +24,9 @@ target, rules and risk areas. To find them:
 ## Handoff between sessions
 
 A summary made by compaction or a new session keeps what happened and loses why. When a task
-continues in another session, by another agent or by another person, keep a handoff note where the
-facts say task notes go (or, without facts, give it in chat for the user to keep).
-
-- Write or update it at each phase boundary (plan approved, slice done, implementation ready,
-  review done) and before you stop with work left.
-- Contents: the goal and scope; the decisions with their reasons and the rejected options; the
-  current state (branch, commits, what works); the evidence so far, with commands; what is not
-  verified; the next step. Link files and commands; do not copy them.
-- At the start of a task, look for its handoff note and read it before anything else. Treat it as a
-  secondary source: check its claims against the code and the commands before you build on them.
+continues in another session, by another agent or by another person, or when you start a task that
+may have a handoff note, read `references/handoff.md` (relative to this skill's folder) and follow
+it.
 
 ## Know the load before you choose the design
 
@@ -125,7 +118,14 @@ load matters, with production-like settings. Label every piece of evidence with 
 where it ran. Check delegate output against the artifact (diff, test run), never against the
 delegate's summary.
 
-Test: every claim in the report points to a command and its result.
+Before you trust, report or act on a measured number (a timing, a speedup, a regression, a
+throughput, an eval score), explain it: name what limits it (CPU, I/O, a lock, the network, a rate
+limit), and confirm the run did the work you think. Check the data volume, cold or warm cache, the
+code path actually taken, and the error count. Compare it with a baseline from the same machine and
+settings.
+
+Test: every claim in the report points to a command and its result, and every number has its
+limiter and its baseline.
 
 ## Subtract before you add
 

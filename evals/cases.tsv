@@ -1,0 +1,16 @@
+id	expect	prompt
+plan-ratelimit	pien-plan	Plan how to add per-tenant rate limiting to our public API (about 2,000 requests per second at peak, 300 tenants). Do not implement anything yet.
+plan-design	pien-plan	I want to move invoice PDF generation out of the request path into a background job. What's the right design? Give me a plan before any code.
+plan-neg-lookup	none	What does HTTP status 429 mean?
+implement-backoff	pien-implement	The plan we agreed is in PLAN.md: add retry with exponential backoff to the webhook sender. Go ahead and implement it.
+implement-neg-typo	none	Fix the typo "recieve" in README.md.
+debug-slow	pien-debug	Our nightly export job started taking 40 minutes instead of 5 minutes since last Tuesday. Find out why.
+debug-flaky	pien-debug	test_checkout_concurrent fails about one run in ten on CI and never locally. What's going on?
+review-branch	pien-review	Review the changes on this branch for defects before I open the merge request.
+review-neg-ci	none	Is CI green on my pull request?
+deliver-push	pien-deliver	Commit these changes with a good message and push the branch.
+deliver-neg-advice	none	Should our team squash-merge or rebase-merge pull requests?
+retro-repeat	pien-retro	You made the same migration mistake twice this week. Do a retro and make sure it can't happen again.
+retro-audit	pien-retro	Audit my skills and memory for stale or duplicate rules.
+setup-facts	pien-setup-project	Set up the project facts file that the pien skills read for this repository.
+principles-neg	none	Explain what idempotency means in one paragraph.

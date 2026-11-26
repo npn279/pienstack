@@ -12,8 +12,22 @@ Read by the pien-* skills. Keep each line short. Link to existing rule files ins
 - Nearest test and lint while editing:
 - Full local CI before push (must mirror the CI jobs):
 - Opt-in or environment-gated tests, when they are required, and the pass rule (for example skipped 0):
-- Local runtime check (how to run the real entry point):
 - Coding standards files the review checks (beyond lint and formatter configs):
+
+## Run the app
+
+How an agent drives the real app to prove behavior. Write real commands, routes and selectors from
+this repository, not examples. Mark a line `UNVERIFIED` until it has been run.
+
+- Launch: the command that starts the app from an empty data folder (migrations and seed data
+  included), the signal that it is ready to use (not only that a process answers), and teardown:
+- Doctor: one read-only check that this instance is worth driving (process up, right build from this
+  source, port owned by us, auth valid):
+- Drive: how to exercise the main features the way a user does (HTTP calls, CLI commands, browser
+  steps with stable selectors), one line per feature:
+- Evidence: what to capture (response, screenshot, transcript, rows written) and where it goes:
+- Cleanup: how to stop only what the run started; evidence survives cleanup:
+- Isolation: can two instances run side by side (ports, data folders)? If not, say so:
 
 ## Scale target
 
@@ -50,3 +64,4 @@ Domain rules a review must always check (for example tenant isolation, billing a
 ## Notes and evidence
 
 - Where task notes, handoff notes and evidence go, and whether they are committed:
+- Decisions: the folder for decision records (ADRs), default `docs/adr/`:

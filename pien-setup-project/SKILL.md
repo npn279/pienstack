@@ -15,10 +15,14 @@ details out of the skills. The lookup rule the skills use is in `../pien-princip
    layout, migration folders and release docs. Read; do not assume.
 2. Draft the facts from `references/template.md`. Fill what the repository shows. Mark each unknown
    as `TODO (ask)`.
-3. Ask the user only the open items, one section at a time, with a recommended answer first. The
+3. Prove "Run the app": run Launch, Doctor, Drive for one feature, Evidence and Cleanup once, as
+   written. Fix the lines that fail; after cleanup, confirm the evidence still exists. Mark any line
+   you could not run `UNVERIFIED` with the reason. If the checkout does not build or start, report
+   that precisely instead of writing steps that were never run.
+4. Ask the user only the open items, one section at a time, with a recommended answer first. The
    scale target always needs the user's number; do not invent it.
-4. Show the draft and let the user edit it.
-5. Write the facts file. Add or update this section in the `AGENTS.md` or `CLAUDE.md` that the
+5. Show the draft and let the user edit it.
+6. Write the facts file. Add or update this section in the `AGENTS.md` or `CLAUDE.md` that the
    lookup finds first (for a multi-repository workspace, the workspace root file):
 
    ```markdown

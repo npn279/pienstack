@@ -48,22 +48,11 @@ command, a public function, a job entry point), preferring seams that existing t
 Write in the plan or report why that seam catches the behavior. Ask the user only when the seam
 choice changes scope or behavior.
 
-Test-first does not fit these changes. Name the exception in the report and verify another way:
+Test-first does not fit configuration or wiring only, schema migrations, throwaway spikes, or
+visual-only UI changes. For those, read `references/test-first-exceptions.md`, name the exception
+in the report and verify the way it says.
 
-- configuration or wiring only: run the real entry point;
-- schema migrations: run the migration and the tests the facts require against a disposable
-  database;
-- a throwaway spike or experiment: delete it, or rebuild it test-first before it stays;
-- visual-only UI changes: check the rendered result.
-
-When a delegate builds a slice, give it one slice at a time. The brief contains: the slice and its
-acceptance check, the seam, the files it may write, "write the test first and paste its failing
-run before you write the code", "no commit, push or branch switch", "do not edit existing tests to
-make them pass", the verify commands, and a request to paste the raw output of every command it ran
-(the red run, the green run, exit codes and skipped counts included). Give it the context you
-already have, so it does not rediscover it. Follow the project's delegation checklist if the facts name one. Before the
-next slice, check the delegate's diff, confirm the red run fails at the new test's assertion,
-rerun the checks yourself, and take the measurement yourself. The delegate's summary is not evidence.
+When a delegate builds a slice, read `references/delegation.md` first.
 
 ## 3. Keep it simple and safe
 
@@ -93,16 +82,32 @@ Scope:
 - Before you report ready: the project's full local CI command, the opt-in tests the facts require
   for the touched area (with the pass rule the facts name), and the scale check for hot paths.
 - If a failure looks unrelated, reproduce it on an unchanged baseline before you call it unrelated.
-- Exercise the real entry point when wiring, startup or integration changed. Confirm the running
-  build uses this source. A build alone does not prove runtime behavior.
+- Exercise the real entry point when wiring, startup or integration changed, using the "Run the app"
+  steps in the project facts when they exist. Confirm the running build uses this source. A build
+  alone does not prove runtime behavior.
 
-## 5. Report
+## 5. Independent review
+
+The author of a change cannot be its only reviewer. Choose by the pien-review lens table:
+
+- **Skeptic-only size** (under about 50 changed lines, 1-2 files, no risk area, no changed
+  contract): read the whole diff once more against the plan and the Skeptic lens yourself.
+- **Anything larger**: run pien-review on the diff in a fresh context that did not write the code
+  (a sub-agent, if the harness has one). Give it pointers (the plan, the diff range, the facts
+  path), not your summary of the change. Check each finding against the source.
+
+Fix P0 and P1 findings that fall inside the plan and the authorization, then rerun the affected
+checks. Report the rest. If no fresh context is available, do one pass per lens yourself and label
+the report "self-review only; no independent reviewer ran".
+
+## 6. Report
 
 Report in the user's language:
 - the changed behavior;
 - the evidence, labeled by what it proves and where it ran, including the red and green run of
   each slice's test, or the test-first exception and how you verified it instead;
 - the scale numbers, and whether the target was real or assumed;
+- the review: who reviewed (fresh context or self), the findings fixed, and the findings left open;
 - what you did not verify;
 - deviations from the plan and out-of-scope findings.
 
