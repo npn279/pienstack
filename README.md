@@ -30,8 +30,8 @@ The script symlinks each skill folder into the skills directory of every install
 ## Evals
 
 `evals/run.sh` checks that each prompt in `evals/cases.tsv` triggers the expected skill. Run it
-after editing a skill's `description:`. See [evals/README.md](evals/README.md); each run costs API
-money.
+after editing a skill's `description:`. See [evals/README.md](evals/README.md); each run uses the
+usage of the account `claude` is logged in with.
 
 ## Project facts
 

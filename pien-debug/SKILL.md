@@ -1,6 +1,6 @@
 ---
 name: pien-debug
-description: Find the root cause of a bug, failure, wrong output or performance problem, and fix it when authorized. Use when something is broken, failing, slow or unexpected and the cause is not yet evidenced.
+description: Find the root cause of a bug, failing or flaky test, wrong output or performance problem, and fix it when authorized. Use when something is broken, failing, intermittent, slow or unexpected and the failure has not been reproduced; reading the code is not evidence.
 ---
 
 # Debug

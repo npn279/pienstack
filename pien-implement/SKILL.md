@@ -1,6 +1,6 @@
 ---
 name: pien-implement
-description: Implement an authorized feature, plan or bug fix that needs coordinated code changes and verification. Handle small local edits directly. Do not use for read-only questions, reviews or documentation-only work.
+description: Implement an approved plan, ticket, feature or bug fix, including small ones and work handed to a delegate agent. Handle only unplanned trivial edits (a typo, a rename) directly. Do not use for read-only questions, reviews or documentation-only work.
 ---
 
 # Implement

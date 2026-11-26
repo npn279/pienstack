@@ -15,7 +15,7 @@ usage() {
 Usage: evals/run.sh [--model M] [--budget USD] [--only TEXT] [--dry-run]
        evals/run.sh --grade RESULTS_DIR [--only TEXT]
 
-Runs each case in cases.tsv with `claude -p` in an empty temp folder
+Runs each case in cases.tsv with `claude -p` in a temp copy of evals/fixture
 (read-only tools only) and checks which pien-* skill it invoked.
 
   --model M        model for every case (default: sonnet)
@@ -100,6 +100,9 @@ while IFS="$(printf '\t')" read -r id expect prompt; do
   fi
   printf 'running %s ...\n' "$id" >&2
   work=$(mktemp -d)
+  cp -R "$DIR/fixture/." "$work/"
+  (cd "$work" && git init -q && git add -A &&
+    git -c user.name=eval -c user.email=eval@example.invalid commit -q -m "fixture") >/dev/null
   rc=0
   (cd "$work" && claude -p "$prompt" --output-format stream-json --verbose \
     --permission-mode dontAsk --allowedTools Skill,Read,Grep,Glob \

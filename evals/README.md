@@ -1,7 +1,9 @@
 # Skill selection evals
 
 Checks that Claude Code picks the right `pien-*` skill for a prompt, and picks none when none
-fits. Each case runs `claude -p` in an empty temp folder with only read-only tools and `Skill` allowed, so it
+fits. Each case runs `claude -p` in a temp copy of `fixture/` (a small Python order service in a
+fresh git repository, with a `PLAN.md`, a slow export, a racy checkout and a README typo), with only
+read-only tools and `Skill` allowed, so it
 tests which skill the model chooses from the descriptions, not the quality of the work that
 follows.
 
@@ -17,7 +19,9 @@ evals/run.sh --model opus --budget 1
 evals/run.sh --grade evals/results/<stamp>   # re-grade saved results
 ```
 
-Each case calls the real API and costs money, up to the `--budget` cap. Results go to
+Each case is a real Claude Code session. It uses the usage of whatever account `claude` is logged
+in with (a claude.ai plan counts it against plan usage; an API key is billed per token). The
+`--budget` cap limits each case either way; the cost the CLI reports is the API-price equivalent. Results go to
 `evals/results/<UTC stamp>/` (git-ignored): `<id>.jsonl` is the transcript, `<id>.err` is stderr.
 The script exits 0 only when every case passes.
 
